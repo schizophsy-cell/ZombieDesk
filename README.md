@@ -1,0 +1,52 @@
+<p align="center">
+  <img src="AppIcon.png" width="160" alt="ZombieDesk Icon" />
+</p>
+
+<h1 align="center">ZombieDesk</h1>
+
+<p align="center">
+  <strong>3D zombies roam beneath your Mac desktop icons—staring up at you and feasting on dragged folders.</strong><br/>
+  3D 丧尸入侵你的 Mac 桌面：在悬浮文件阴影下游荡、突然扭头仰望镜头、啃食并异变你拖动的文件夹。
+</p>
+
+<p align="center">
+  <a href="https://github.com/lobideng/ZombieDesk/releases/latest"><strong>⬇️ Download for macOS (.dmg)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://lobideng.itch.io/zombiedeck"><strong>❤️ Support on itch.io</strong></a>
+</p>
+
+---
+
+## ✨ Features / 核心特色
+
+- **True 3D Desktop Layer (Swift + Metal)** — Zombies shamble, crawl, and limp *underneath* your floating desktop files with real-time per-pixel shadows cast from desktop icons, and adapt their lighting to your wallpaper.
+- **Eerie Fourth-Wall Stares** — Dazed zombies occasionally stop mid-stride, twist their necks upward to stare straight through the screen at you, and suffer involuntary horror-movie shoulder/neck tics.
+- **Interactive Physics & Lens Gore** — Click to knock them down or blow them apart into dense dark blood mist and out-of-focus camera-lens splatters. Grab and fling zombies into each other like bowling pins, or slam them against the screen edge with directional recoil!
+- **Folder Infection** — Drag any desktop folder to drop it to the ground—a pack of zombies will rush in, tear it apart in a shower of color-matched folder shards, and mutate it into a zombie folder. *(All folder icons are automatically restored when you quit!)*
+- **Customizable Menu Bar (`🧟`)** — Smoothly resize zombies (`40pt` – `340pt`), switch blood styles (`Dark Red` / `Toxic Green` / `No Blood`), adjust volume, or unleash **Cataclysm (+100 Zombies)**.
+- **Auto-Pause** — Automatically pauses and mutes when you enter fullscreen apps or videos.
+- **Auto Language** — Automatically adapts to English & Chinese based on your macOS system language.
+
+### 🤫 Hidden Secrets / 隐藏彩蛋
+- Press **`P`** while on the desktop (or **`⌥ Option + P`** anywhere) to freeze every zombie mid-stride and make them all turn to stare at you in silence.
+- Try wiping out **100 zombies at once**…
+
+---
+
+## 📦 Installation / 安装方式
+
+**Requirements**: macOS 13.0 (Ventura) or later
+
+1. Download **`ZombieDesk-0.2.0.dmg`** from [**Releases**](https://github.com/lobideng/ZombieDesk/releases/latest) or [**itch.io**](https://lobideng.itch.io/zombiedeck).
+2. Open the `.dmg` and drag **`ZombieDesk.app`** into your **Applications** folder.
+3. Since this indie build is not notarized by Apple yet, macOS may show a warning on first launch:
+   - **Right-click** `ZombieDesk.app` → **Open** → **Open**;
+   - Or open **System Settings → Privacy & Security** and click **Open Anyway**.
+4. Allow **Finder Automation** when prompted so zombies can react when you drag desktop folders.
+5. Control everything from the **🧟** icon in your top menu bar.
+
+---
+
+<p align="center">
+  Made by <a href="https://lobideng.itch.io/zombiedeck"><strong>lobideng</strong></a>
+</p>
