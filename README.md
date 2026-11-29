@@ -45,7 +45,6 @@
 - **Auto Language** — Automatically adapts to English & Chinese based on your system language.
 
 ### 🤫 Hidden Secrets / 隐藏彩蛋
-- Press **`P`** while on the desktop (or **`⌥ Option + P`** anywhere on macOS) to freeze every zombie mid-stride and make them all turn to stare at you in silence.
 - Try wiping out **100 zombies at once**…
 
 ---
