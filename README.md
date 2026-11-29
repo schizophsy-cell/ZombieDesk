@@ -15,6 +15,21 @@
   <a href="https://lobideng.itch.io/zombiedeck"><strong>❤️ Support on itch.io</strong></a>
 </p>
 
+<p align="center">
+  <img src="demo.gif" width="760" alt="ZombieDesk Live Demo" />
+</p>
+
+---
+
+## 📸 Screenshots / 实机截图
+
+<table>
+  <tr>
+    <td><img src="screenshot_1.jpg" alt="ZombieDesk Screenshot 1" /></td>
+    <td><img src="screenshot_2.jpg" alt="ZombieDesk Screenshot 2" /></td>
+  </tr>
+</table>
+
 ---
 
 ## ✨ Features / 核心特色
