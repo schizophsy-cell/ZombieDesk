@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lobideng/ZombieDesk/releases/latest"><strong>⬇️ Download for macOS (.dmg)</strong></a>
+  <a href="https://github.com/schizophsy-cell/ZombieDesk/releases/latest"><strong>⬇️ Download for macOS (.dmg)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://lobideng.itch.io/zombiedeck"><strong>❤️ Support on itch.io</strong></a>
 </p>
@@ -37,7 +37,7 @@
 
 **Requirements**: macOS 13.0 (Ventura) or later
 
-1. Download **`ZombieDesk-0.2.0.dmg`** from [**Releases**](https://github.com/lobideng/ZombieDesk/releases/latest) or [**itch.io**](https://lobideng.itch.io/zombiedeck).
+1. Download **`ZombieDesk-0.2.0.dmg`** from [**Releases**](https://github.com/schizophsy-cell/ZombieDesk/releases/latest) or [**itch.io**](https://lobideng.itch.io/zombiedeck).
 2. Open the `.dmg` and drag **`ZombieDesk.app`** into your **Applications** folder.
 3. Since this indie build is not notarized by Apple yet, macOS may show a warning on first launch:
    - **Right-click** `ZombieDesk.app` → **Open** → **Open**;
