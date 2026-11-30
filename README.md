@@ -5,8 +5,9 @@
 <h1 align="center">ZombieDesk</h1>
 
 <p align="center">
-  <strong>macOS &amp; Windows (x64)</strong> · <strong>3D zombies roam beneath your desktop icons—staring up at you and feasting on dragged folders.</strong><br/>
-  3D 丧尸入侵你的桌面（支持 macOS 与 Windows x64）：在悬浮文件阴影下游荡、突然扭头仰望镜头、啃食并异变你拖动的文件夹。
+  <strong>Free 3D Desktop Zombie Pet for macOS &amp; Windows (x64)</strong><br/>
+  Everyone puts cute cats on their desktop. Put <strong>100 3D zombies</strong> under your icons—grab &amp; hurl them like bowling pins, or drag your <code>Q4_Report</code> folder and watch them swarm &amp; chew it to shreds <em>(zero real files harmed)</em>.<br/>
+  别人桌面养小猫，你在桌面养 100 只 3D 丧尸（支持 macOS 与 Windows x64）：随手拎起来甩保龄球、拖个「年度PPT」文件夹看它们集体冲上去啃成碎屑（退出自动复原，绝不删真文件）。
 </p>
 
 <p align="center">
@@ -27,6 +28,7 @@
 
 <table>
   <tr>
+    <td><img src="horde_demo.jpg" alt="100-Zombie Horde Chewing Q4_Report Folder" /></td>
     <td><img src="screenshot_1.jpg" alt="ZombieDesk Screenshot 1" /></td>
     <td><img src="screenshot_2.jpg" alt="ZombieDesk Screenshot 2" /></td>
   </tr>
