@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/schizophsy-cell/ZombieDesk/releases/download/v0.2.0/ZombieDesk-0.2.0.dmg"><strong>⬇️ Download for macOS Apple Silicon (.dmg)</strong></a>
+  <a href="https://github.com/schizophsy-cell/ZombieDesk/releases/download/v0.3.0/ZombieDesk-0.3.0.dmg"><strong>⬇️ Download for macOS Apple Silicon v0.3.0 (.dmg)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/schizophsy-cell/ZombieDesk/releases/download/v0.2.0/ZombieDesk-Windows-x64.zip"><strong>🪟 Download for Windows 10/11 x64 (.zip)</strong></a>
+  <a href="https://github.com/schizophsy-cell/ZombieDesk/releases/download/v0.2.0/ZombieDesk-Windows-x64.zip"><strong>🪟 Download for Windows 10/11 x64 v0.2.0 (.zip)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/schizophsy-cell/ZombieDesk/releases/tag/v0.2.0"><strong>📦 All Releases</strong></a>
+  <a href="https://github.com/schizophsy-cell/ZombieDesk/releases"><strong>📦 All Releases</strong></a>
   &nbsp;·&nbsp;
   <a href="https://lobideng.itch.io/zombiedeck"><strong>❤️ Support on itch.io</strong></a>
 </p>
@@ -43,6 +43,7 @@
 - **True 3D Desktop Layer (Swift + Metal / Rust + wgpu)** — Zombies shamble, crawl, and limp *underneath* your floating desktop files with real-time per-pixel shadows cast from desktop icons, and adapt their lighting to your wallpaper.
 - **Eerie Fourth-Wall Stares** — Dazed zombies occasionally stop mid-stride, twist their necks upward to stare straight through the screen at you, and suffer involuntary horror-movie shoulder/neck tics.
 - **Interactive Physics & Lens Gore** — Click to knock them down or blow them apart into dense dark blood mist and out-of-focus camera-lens splatters. Grab and fling zombies into each other like bowling pins, or slam them against the screen edge with directional recoil!
+- **Survivors, Window Climbing & Campfire (macOS v0.3.0)** — Desktop survivors roam, dodge, fight back, climb onto your macOS app windows with pixel-accurate window occlusion (staying anchored to their window across Spaces), sit along window edges, and even light a real-time Metal campfire to warm up.
 - **Folder Infection** — Drag any desktop folder to drop it to the ground—a pack of zombies will rush in, tear it apart in a shower of color-matched folder shards, and mutate it into a zombie folder. *(All folder icons are automatically restored when you quit!)*
 - **Customizable Menu Bar / System Tray (`🧟`)** — Smoothly resize zombies (`40pt` – `340pt`), switch blood styles (`Dark Red` / `Toxic Green` / `No Blood`), adjust volume, or unleash **Cataclysm (+100 Zombies)**.
 - **Auto-Pause** — Automatically pauses and mutes when you enter fullscreen apps or videos.
@@ -60,7 +61,7 @@
 > **Note:** Currently supports **Apple Silicon Macs (M1/M2/M3/M4)** running **macOS 13.0 or later** only. **Intel Macs are not supported.**  
 > **提示**：Mac 版目前仅支持 **macOS 13.0 及以上的 Apple Silicon（M1/M2/M3/M4）机型**，**暂不支持 Intel 芯片 Mac**。
 
-1. Download **`ZombieDesk-0.2.0.dmg`** ([Direct Download](https://github.com/schizophsy-cell/ZombieDesk/releases/download/v0.2.0/ZombieDesk-0.2.0.dmg) · [Releases](https://github.com/schizophsy-cell/ZombieDesk/releases/tag/v0.2.0) · [itch.io](https://lobideng.itch.io/zombiedeck)).
+1. Download **`ZombieDesk-0.3.0.dmg`** ([Direct Download](https://github.com/schizophsy-cell/ZombieDesk/releases/download/v0.3.0/ZombieDesk-0.3.0.dmg) · [Releases](https://github.com/schizophsy-cell/ZombieDesk/releases/tag/v0.3.0) · [itch.io](https://lobideng.itch.io/zombiedeck)).
 2. Open the `.dmg` and drag **`ZombieDesk.app`** into your **Applications** folder.
 3. Since this indie build is not notarized by Apple yet, macOS may show a warning on first launch:
    - **Right-click** `ZombieDesk.app` → **Open** → **Open**;
